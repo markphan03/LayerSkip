@@ -22,13 +22,13 @@ The original benchmark.py is intentionally kept unchanged.
 # python benchmark2.py \
 #   --model facebook/layerskip-llama2-7B \
 #   --dataset cnn_dm_summarization \
-#   --num_samples 200 \
+#   --num_samples 2 \
 #   --evaluation_file benchmark_inputs_200.jsonl \
 #   --generation_strategy early_exit_speculative \
 #   --ee_checkpoint checkpoints/ee_cnn/best_model/final.pt \
-#   --ee_threshold 0.8 \
-#   --ee_classifier_start_layer 1 \
-#   --exit_layer 8 \
+#   --ee_threshold 0.9 \
+#   --ee_classifier_start_layer 4 \
+#   --exit_layer 12 \
 #   --num_speculations 6 \
 #   --max_steps 512 \
 #   --sample true \
